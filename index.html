@@ -220,10 +220,7 @@ function exec() {
   cmd.value = '';
   cmd.style.height = 'auto';
 
-  if (str.toLowerCase().includes('who is hwyer'))
-    result = 'He is a SB'
-  else
-    result = ZnRun(str);
+  result = ZnRun(str);
   if (result !== '') {
     appendLine(result, result[0] === '!' ? 'error' : 'result');
   }
