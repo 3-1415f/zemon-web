@@ -63,7 +63,7 @@
 var Module = {
   locateFile: function (path, scriptDirectory) {
     if (path.endsWith('.wasm')) {
-      return 'https://zn-std.netlify.app/zn.wasm';
+      return './zn.wasm';
     }
     return scriptDirectory + path;
   }
